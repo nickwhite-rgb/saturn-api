@@ -13,6 +13,7 @@ Live version (with comments and tweaks): https://claude.ai/artifact/Fq6icUzQXM3v
 | `Settings.dc.html` | Settings (gear button) |
 | `Users.dc.html` | Users & permissions list (super admin only) |
 | `UserAccess.dc.html` | One user's tick-and-flick access page |
+| `Network.dc.html` | Radio network: shed hub, links, signal, 4G backup, LoRaWAN sensors (draft idea) |
 
 ## What's decided
 

@@ -57,6 +57,14 @@
       "x": 940,
       "y": 2680,
       "is_interactive": true
+    },
+    "Network.dc.html": {
+      "h": 1180,
+      "title": "Radio network (super admin)",
+      "w": 390,
+      "x": 1410,
+      "y": 2680,
+      "is_interactive": true
     }
   },
   "createdOnFiles": {
@@ -101,8 +109,8 @@
     },
     "titleC": {
       "kind": "title1",
-      "maxW": 1330,
-      "text": "Settings & users (super admin)",
+      "maxW": 1800,
+      "text": "Settings, users & network (super admin)",
       "w": 240,
       "x": 0,
       "y": 2420
@@ -123,7 +131,8 @@
     "Clean-IO.dc.html",
     "Settings.dc.html",
     "Users.dc.html",
-    "UserAccess.dc.html"
+    "UserAccess.dc.html",
+    "Network.dc.html"
   ],
   "pages": [],
   "title": "Saturn Command Center \u2013 Look Options"
