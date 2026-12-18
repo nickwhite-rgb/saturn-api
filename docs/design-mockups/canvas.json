@@ -65,6 +65,22 @@
       "x": 1410,
       "y": 2680,
       "is_interactive": true
+    },
+    "DevicePhone.dc.html": {
+      "h": 1760,
+      "title": "Device page \u2013 phone (Opta example)",
+      "w": 390,
+      "x": 0,
+      "y": 4280,
+      "is_interactive": true
+    },
+    "DeviceWiring.dc.html": {
+      "h": 1080,
+      "title": "Device page \u2013 big screen wiring view",
+      "w": 1280,
+      "x": 470,
+      "y": 4280,
+      "is_interactive": true
     }
   },
   "createdOnFiles": {
@@ -80,7 +96,8 @@
     "titleB",
     "titleC",
     "noteSample",
-    "noteTap"
+    "noteTap",
+    "titleD"
   ],
   "notes": {
     "noteSample": {
@@ -122,6 +139,14 @@
       "w": 260,
       "x": 940,
       "y": 700
+    },
+    "titleD": {
+      "kind": "title1",
+      "maxW": 1750,
+      "text": "Device page: wiring, talk-to-change, history & roadmap",
+      "w": 240,
+      "x": 0,
+      "y": 4020
     }
   },
   "order": [
@@ -132,7 +157,9 @@
     "Settings.dc.html",
     "Users.dc.html",
     "UserAccess.dc.html",
-    "Network.dc.html"
+    "Network.dc.html",
+    "DevicePhone.dc.html",
+    "DeviceWiring.dc.html"
   ],
   "pages": [],
   "title": "Saturn Command Center \u2013 Look Options"

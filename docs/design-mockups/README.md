@@ -15,6 +15,9 @@ Live version (with comments and tweaks): https://claude.ai/artifact/Fq6icUzQXM3v
 | `UserAccess.dc.html` | One user's tick-and-flick access page |
 | `Network.dc.html` | Radio network: shed hub, links, signal, 4G backup, LoRaWAN sensors (draft idea) |
 
+| `DevicePhone.dc.html` | Device page (phone): picture of the controller, each input/output and where it's wired, talk-to-change with Yes approval, change history, red/amber/green roadmap |
+| `DeviceWiring.dc.html` | Device page (big screen): wiring diagram with live wire colours, plus the same chat, history and roadmap |
+
 ## What's decided
 
 - One layout (light mode's) in **light and dark**, with a sun/moon toggle and a settings gear in the top bar of every screen.

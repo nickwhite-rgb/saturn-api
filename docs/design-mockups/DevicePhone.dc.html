@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shed controller device page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6c2b9e}a:hover{color:#4a1d6e}
+</style>
+</helmet>
+<div style="width: 390px; height: 1760px; box-sizing: border-box; background: #f4f5f7; color: #0b103d; font-family: 'Open Sans', sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <div style="background: #ffffff; border-bottom: 3px solid #6c2b9e; padding: 14px 16px; display: flex; align-items: center; gap: 10px">
+    <a href="Clean-IO.dc.html" aria-label="Back to site" style="color: #0b103d; font-size: 24px; text-decoration: none; padding-right: 4px">‹</a>
+    <img src="/_blob/c305e97947a5dbe4a270afd101043124" alt="Saturn Electrical" style="width: 40px; height: auto; display: block">
+    <div style="flex: 1"><div style="font-family: Montserrat, sans-serif; font-size: 17px; font-weight: 700">Shed controller</div><div style="font-size: 12px; color: #4a4f63">Nick's Shed · Arduino Opta · program v1.3</div></div>
+    <span style="font-size: 12px; font-weight: 600; color: #166534; background: #e3f4ea; border-radius: 999px; padding: 3px 10px">Online</span>
+  </div>
+
+  <div style="padding: 14px; display: flex; flex-direction: column; gap: 12px">
+
+    <div style="background: #ffffff; border: 1px solid #c7cad3; border-radius: 14px; padding: 12px">
+      <svg viewBox="0 0 340 190" width="100%" role="img" aria-label="Illustration of the shed controller with input terminals on top and output terminals underneath">
+        <rect x="70" y="10" width="200" height="170" rx="10" fill="#eef0f4" stroke="#c7cad3" stroke-width="2"></rect>
+        <rect x="80" y="18" width="180" height="26" rx="3" fill="#2f8f4e"></rect>
+        <text x="170" y="36" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="700" fill="#ffffff">I1  I2  I3  I4  I5  I6  I7  I8   +  −</text>
+        <rect x="95" y="58" width="150" height="70" rx="6" fill="#ffffff" stroke="#c7cad3"></rect>
+        <text x="170" y="80" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="13" font-weight="800" fill="#0b103d">SHED CONTROLLER</text>
+        <circle cx="111" cy="100" r="4" fill="#15803d"></circle><circle cx="127" cy="100" r="4" fill="#15803d"></circle><circle cx="143" cy="100" r="4" fill="#15803d"></circle><circle cx="159" cy="100" r="4" fill="#15803d"></circle>
+        <circle cx="175" cy="100" r="4" fill="#c7cad3"></circle><circle cx="191" cy="100" r="4" fill="#c2410c"></circle><circle cx="207" cy="100" r="4" fill="#15803d"></circle><circle cx="223" cy="100" r="4" fill="#15803d"></circle>
+        <text x="170" y="120" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="9" fill="#4a4f63">inputs I1–I8</text>
+        <rect x="80" y="146" width="180" height="26" rx="3" fill="#2f8f4e"></rect>
+        <text x="170" y="164" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="700" fill="#ffffff">O1   O2   O3   O4   24V</text>
+      </svg>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #4a4f63"><span style="flex: 1">Illustration. The real app shows your photo of the installed board.</span><a href="#" style="font-weight: 600; text-decoration: none">Add photo</a></div>
+    </div>
+
+    <div style="font-size: 12px; color: #4a4f63; letter-spacing: 0.6px; padding: 0 4px">INPUTS · WHERE EACH ONE COMES FROM</div>
+    <div style="background: #ffffff; border: 1px solid #c7cad3; border-radius: 14px; overflow: hidden">
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I1</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C1 in Auto</div><div style="font-size: 12px; color: #4a4f63">from HOA switch S1 · wire 101</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I2</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C1 running</div><div style="font-size: 12px; color: #4a4f63">from K1 aux contact · wire 102</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I3</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C1 overload OK</div><div style="font-size: 12px; color: #4a4f63">from OL1 aux (NC) · wire 103</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I4</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C2 in Auto</div><div style="font-size: 12px; color: #4a4f63">from HOA switch S2 · wire 104</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I5</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #c7cad3"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C2 running</div><div style="font-size: 12px; color: #4a4f63">from K2 aux contact · wire 105</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef; background: #fdf6f2"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #fbece3; color: #7a2e0e; border-radius: 6px; padding: 3px 6px">I6</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #c2410c"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600; color: #7a2e0e">C2 overload TRIPPED</div><div style="font-size: 12px; color: #4a4f63">from OL2 aux (NC) · wire 106</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I7</span><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; min-width: 56px">7.4 bar</span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Air pressure</div><div style="font-size: 12px; color: #4a4f63">0–10 V transmitter PT1 · wire 107</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #e8eaef; border-radius: 6px; padding: 3px 6px">I8</span><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; min-width: 56px">68 %</span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Tank level</div><div style="font-size: 12px; color: #4a4f63">0–10 V sensor LT1 · wire 108</div></div></div>
+    </div>
+
+    <div style="font-size: 12px; color: #4a4f63; letter-spacing: 0.6px; padding: 0 4px">OUTPUTS · WHAT EACH ONE SWITCHES</div>
+    <div style="background: #ffffff; border: 1px solid #c7cad3; border-radius: 14px; overflow: hidden">
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #f3ecfa; color: #4a1d6e; border-radius: 6px; padding: 3px 6px">O1</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C1 run</div><div style="font-size: 12px; color: #4a4f63">to K1 contactor coil · wire 201</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #f3ecfa; color: #4a1d6e; border-radius: 6px; padding: 3px 6px">O2</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #c7cad3"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C2 run</div><div style="font-size: 12px; color: #4a4f63">to K2 contactor coil · wire 202</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid #e8eaef"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #f3ecfa; color: #4a1d6e; border-radius: 6px; padding: 3px 6px">O3</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #c7cad3"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Receiver drain</div><div style="font-size: 12px; color: #4a4f63">to drain solenoid SV1 · wire 203</div></div></div>
+      <div style="display: flex; align-items: center; gap: 10px; padding: 9px 12px"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 12px; background: #f3ecfa; color: #4a1d6e; border-radius: 6px; padding: 3px 6px">O4</span><span style="width: 10px; height: 10px; border-radius: 50%; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Tank pump enable</div><div style="font-size: 12px; color: #4a4f63">to pump control relay KA4 · wire 204</div></div></div>
+    </div>
+
+    <div style="font-size: 12px; color: #4a4f63; letter-spacing: 0.6px; padding: 0 4px">TALK TO THIS CONTROLLER</div>
+    <div style="background: #ffffff; border: 1px solid #c7cad3; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+      <div style="align-self: flex-end; max-width: 86%; background: #6c2b9e; color: #ffffff; border-radius: 14px 14px 4px 14px; padding: 10px 12px; font-size: 14px">Make C2 only kick in below 6.0 bar, and stop the compressors short-cycling. 10 minutes off between starts.</div>
+      <div style="align-self: flex-start; max-width: 92%; background: #f4f5f7; border-radius: 14px 14px 14px 4px; padding: 10px 12px; font-size: 14px">I've drafted the change. I checked it in the simulator first. Nothing runs until you say yes.</div>
+      <div style="border: 2px solid #6c2b9e; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: center; gap: 8px"><div style="flex: 1; font-family: Montserrat, sans-serif; font-weight: 700">Change v1.4 (draft)</div><span style="font-size: 11px; font-weight: 700; color: #166534; background: #e3f4ea; border-radius: 999px; padding: 2px 8px">LOW RISK</span></div>
+        <div style="font-size: 13px; line-height: 1.5">• C2 cut-in: <s style="color: #8f93a3">6.5 bar</s> → <strong>6.0 bar</strong><br>• Min off time: <s style="color: #8f93a3">60 s</s> → <strong>10 min</strong></div>
+        <div style="font-size: 12px; color: #4a4f63">Touches: O1 C1 run, O2 C2 run · Simulator: 6 of 6 tests passed · Undo any time</div>
+        <a href="#" style="background: #6c2b9e; color: #ffffff; border-radius: 10px; padding: 12px; text-align: center; font-weight: 700; text-decoration: none; font-size: 14px">Yes, make the change</a>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><a href="#" style="border: 1px solid #c7cad3; border-radius: 10px; padding: 10px; text-align: center; color: #0b103d; text-decoration: none; font-size: 13px; font-weight: 600">Change it</a><a href="#" style="border: 1px solid #c7cad3; border-radius: 10px; padding: 10px; text-align: center; color: #0b103d; text-decoration: none; font-size: 13px; font-weight: 600">No</a></div>
+        <div style="font-size: 12px; color: #4a4f63">You'll confirm with your PIN or face. It's logged under your name.</div>
+      </div>
+      <label style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; color: #4a4f63">Ask or describe a change</span><input type="text" placeholder="e.g. add a pump timer…" style="border: 1px solid #c7cad3; border-radius: 10px; padding: 11px 12px; font-size: 14px; min-height: 44px; box-sizing: border-box"></label>
+    </div>
+
+    <div style="font-size: 12px; color: #4a4f63; letter-spacing: 0.6px; padding: 0 4px">CHANGE HISTORY</div>
+    <div style="background: #ffffff; border: 1px solid #c7cad3; border-radius: 14px; padding: 4px 14px">
+      <div style="padding: 10px 0; border-bottom: 1px solid #e8eaef; display: flex; gap: 10px"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; color: #6c2b9e; min-width: 34px">v1.3</span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Tank pump trips after 30 min run</div><div style="font-size: 12px; color: #4a4f63">Nick · approved 18 Dec · after burst-pipe scare</div></div><a href="#" style="font-size: 12px; text-decoration: none">Undo</a></div>
+      <div style="padding: 10px 0; border-bottom: 1px solid #e8eaef; display: flex; gap: 10px"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; color: #6c2b9e; min-width: 34px">v1.2</span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Swap lead compressor every 24 h</div><div style="font-size: 12px; color: #4a4f63">Nick · approved 10 Dec</div></div></div>
+      <div style="padding: 10px 0; border-bottom: 1px solid #e8eaef; display: flex; gap: 10px"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; color: #6c2b9e; min-width: 34px">v1.1</span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Commissioned: all 12 I/O checked</div><div style="font-size: 12px; color: #4a4f63">Nick · 2 Dec · check sheet attached</div></div></div>
+      <div style="padding: 10px 0; display: flex; gap: 10px"><span style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; color: #6c2b9e; min-width: 34px">v1.0</span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Installed and wired</div><div style="font-size: 12px; color: #4a4f63">Nick · 1 Dec · photos and drawing attached</div></div></div>
+    </div>
+
+    <div style="font-size: 12px; color: #4a4f63; letter-spacing: 0.6px; padding: 0 4px">ROADMAP</div>
+    <div style="background: #ffffff; border: 1px solid #c7cad3; border-radius: 14px; padding: 4px 14px">
+      <div style="padding: 10px 0; border-bottom: 1px solid #e8eaef; display: flex; align-items: center; gap: 10px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #c2410c"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">C2 keeps tripping overload</div><div style="font-size: 12px; color: #7a2e0e">Blocked · needs motor check on site</div></div></div>
+      <div style="padding: 10px 0; border-bottom: 1px solid #e8eaef; display: flex; align-items: center; gap: 10px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #d99a0b"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Tune drain timing</div><div style="font-size: 12px; color: #6b4a00">In progress · watching for a week</div></div></div>
+      <div style="padding: 10px 0; border-bottom: 1px solid #e8eaef; display: flex; align-items: center; gap: 10px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #15803d"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Pressure transmitter</div><div style="font-size: 12px; color: #166534">Done · commissioned 2 Dec</div></div></div>
+      <div style="padding: 10px 0; display: flex; align-items: center; gap: 10px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #c7cad3"></span><div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Add energy meter</div><div style="font-size: 12px; color: #4a4f63">Planned · January</div></div></div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1760}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
